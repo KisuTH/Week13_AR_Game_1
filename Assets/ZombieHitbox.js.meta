@@ -1,0 +1,44 @@
+- !<AssetImportMetadata/8a8f3c9e-8444-47db-b4fc-f396cbd7ad63>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> aeb7c4dc-5e53-4a89-92f4-43cfefcfd317
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> aeb7c4dc-5e53-4a89-92f4-43cfefcfd317
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 4d8b4b04-c048-46ef-b818-f73f8be349e7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/4d8b4b04-c048-46ef-b818-f73f8be349e7>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 165ff547-4287-4439-9f28-864142af9a76
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    attackRange: false
+    playerObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - playerObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      attackRange: !<float> 15.000000
+  ScriptTypes:
+    -
+      {}

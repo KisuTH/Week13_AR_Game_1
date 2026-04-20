@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/f753e6a5-5c97-4b45-8d31-556e551ebb66>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> cf6509bc-b333-4938-84a9-e43ef45c9aaa
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> cf6509bc-b333-4938-84a9-e43ef45c9aaa
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 112f2678-77da-4bf0-bd16-68cb6171be20
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/112f2678-77da-4bf0-bd16-68cb6171be20>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 54d9d4c6-9f62-496f-80fe-6ead61d5bc75
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    characterController: false
+    endScreen: false
+    finalScoreText: false
+    gameHUD: false
+    scoreText: false
+    startScreen: false
+    timerText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - characterController: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      startScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      gameHUD: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      endScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      timerText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      scoreText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      finalScoreText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
